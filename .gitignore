@@ -1,0 +1,34 @@
+# Generated Vivado project data
+.Xil/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.tmp/
+*.xpr.bak
+*.dcp
+*.bit
+*.ltx
+
+# XSim working files, waveform databases and tool logs
+xsim.dir/
+*.wdb
+*.jou
+*.log
+*.str
+*.pb
+*.rlx
+*.sdb
+*.obj
+*.exe
+webtalk*
+
+# Local editors and scratch builds
+build/
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store

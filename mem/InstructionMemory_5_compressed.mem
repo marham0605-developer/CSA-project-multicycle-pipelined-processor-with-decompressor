@@ -1,0 +1,16 @@
+// 5 compressed instructions 
+// <byte> // <address>: <instruction>   (| marks the remaining bytes of the same instruction, C = compressed)
+// one byte per line, lowest byte first
+00110001 // 0x0000: C c.li x8, 0xc
+01000100 //        |
+10010101 // 0x0002: C c.li x9, 0x5
+01000100 //        |
+00100110 // 0x0004: C c.add x8, x9
+10010100 //        |
+00000101 // 0x0006: C c.sub x8, x9
+10001100 //        |
+01100101 // 0x0008: C c.and x8, x9
+10001100 //        |
+// ---- done: ----
+00000001 // 0x000a: C c.j 0xa
+10100000 //        |
